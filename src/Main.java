@@ -53,13 +53,11 @@ public class Main {
 //
 //[10,-21, 30, 31, -25]
         int[] numbers1 = {10, -21, 30, 31, -25};
-        for (int i = 0; i > numbers1.length; i++) {
+        for (int i = 0; i < numbers1.length; i++) {
             if (numbers1[i] > 0) {
-                int array1 = 0;
-                System.out.println(array1 + "is a positive number");
-                int array2 = 0;
-                if (0 < numbers1[i]) {
-                    System.out.println(array2 + "is a positive number");
+                System.out.println(numbers1[i] + "is a positive number");
+            } else {
+                    System.out.println(numbers1[i] + "is a negative number");
 
                 }
             }
@@ -73,9 +71,8 @@ public class Main {
 
             String[] array = {"Tuwaiq", "Bootcamp", "Student", "JAVA"};
             String word1 = "";
-            for (i = 1; i < word1.length(); i++) ;
+            for (int i = 1; i < word1.length(); i++) ;
             String shortest = word1;
             System.out.println("shortest word is :" + shortest);
         }
     }
-}
