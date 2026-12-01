@@ -24,8 +24,9 @@ public class Main {
         //2. Write a Java program that accept a String and a number from the user,
         //then print the character at the given index( the number)
         System.out.println("Enter string :");
-        String word = input.nextLine();
         input.nextLine();
+        String word = input.nextLine();
+
         System.out.println("Enter number :");
         int index = input.nextInt();
 
